@@ -1,0 +1,12 @@
+body {
+  padding: 8px;
+  font-family: "Google Sans", sans-serif;
+}
+
+#content {
+  text-align: center;
+}
+
+.restaurant-img {
+  width: 500px;
+}
