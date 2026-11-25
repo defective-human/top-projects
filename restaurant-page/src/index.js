@@ -1,4 +1,5 @@
 import "./styles.css";
-import { Home } from "./home.js";
+import showHomePage from "./home.js";
+import showMenuPage from "./menu.js"
 
-Home();
+showHomePage();

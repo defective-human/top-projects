@@ -1,6 +1,6 @@
 import wanminRestaurantImg from "./images/wanmin-restaurant.jpeg";
 
-function Home() {
+export default function showHomePage() {
   document.querySelector("#content").innerHTML = `
     <div>
       <h1>Wanmin Restaurant</h1>
@@ -11,5 +11,3 @@ function Home() {
     </div>
   `;
 }
-
-export { Home };
