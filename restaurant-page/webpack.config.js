@@ -19,13 +19,13 @@ export default {
   module: {
     rules: [
       // Image files we reference in our HTML template, e.g. as the src of an <img>
-      {
-        test: /\.html$/i,
-        use: ["html-loader"],
-      },
+      // {
+      //   test: /\.html$/i,
+      //   use: ["html-loader"],
+      // },
       // Images we use in our JavaScript, where we will need to import the files
       {
-        test: /\.(png|svg|jpg|jpeg|gif)$/i,
+        test: /\.(png|svg|jpg|jpeg|gif|webp)$/i,
         type: "asset/resource",
       },
     ],

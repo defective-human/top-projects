@@ -31,6 +31,7 @@ input, button, textarea, select {
 body {
   font-family: "Google Sans", sans-serif;
   color: var(--dark);
+  background-color: var(--white);
 }
 
 header {
@@ -50,23 +51,55 @@ nav > button {
   background-color: transparent;
   color: var(--dark);
   border: 1px solid var(--dark);
+  border-radius: 8px;
   font-weight: 500;
 }
 
 h1 {
-  margin-bottom: 0.5em;
+  margin-bottom: 1em;
 }
 
 #content {
-  padding: 8px;
+  padding: 0 16px;
   text-align: center;
 }
 
-.restaurant-img {
+.restaurant__img {
   width: 500px;
   margin: 0 auto;
+  border: 2px solid var(--dark);
+  border-radius: 8px;
 }
 
-.restaurant-desc {
+.restaurant__description {
   margin-top: 1em;
+}
+
+.menu {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 16px;
+}
+
+.dish {
+  border: 2px solid var(--dark);
+  padding: 8px;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  border-radius: 8px;
+}
+
+.dish__img {
+  max-width: 256px;
+  align-self: center;
+}
+
+.dish__description {
+  margin-bottom: 1em;
+}
+
+.dish__price {
+  font-weight: 700;
+  margin-top: auto;
 }
