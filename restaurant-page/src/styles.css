@@ -66,15 +66,20 @@ nav > button:focus {
 
 h1 {
   margin-bottom: 1em;
+  text-align: center;
 }
 
 #content {
   padding: 16px;
-  text-align: center;
+  /* text-align: center; */
+}
+
+.restaurant {
+  max-width: 700px;
+  margin: 0 auto;
 }
 
 .restaurant__img {
-  /* width: 500px; */
   margin: 0 auto;
   border: 2px solid var(--dark);
   border-radius: 8px;
@@ -85,18 +90,24 @@ h1 {
 }
 
 .menu {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 16px;
 }
 
 .dish {
+  flex-basis: 350px;
   border: 2px solid var(--dark);
-  padding: 8px;
+  padding: 12px;
   background-color: var(--very-light);
   display: flex;
   flex-direction: column;
   border-radius: 8px;
+}
+
+.dish__name {
+  text-align: center;
 }
 
 .dish__img {
@@ -111,4 +122,5 @@ h1 {
 .dish__price {
   font-weight: 700;
   margin-top: auto;
+  text-align: center;
 }
