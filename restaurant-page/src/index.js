@@ -10,6 +10,7 @@ const navButtons = document.querySelectorAll(".nav-button");
 const homeButton = document.querySelector(".nav-button[data-page='home']");
 let lastActiveNavButton;
 
+// Show home page at the start
 homeButton.classList.add("nav-button--active");
 lastActiveNavButton = homeButton;
 showHomePage();
