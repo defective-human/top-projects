@@ -55,11 +55,7 @@ nav > button {
   padding: 4px 0;
 }
 
-nav > button:hover {
-  background-color: white;
-}
-
-nav > button:focus {
+.nav-button--active {
   background-color: white;
 }
 
