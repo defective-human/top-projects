@@ -1,0 +1,179 @@
+/*!****************************!*\
+  !*** css ./src/styles.css ***!
+  \****************************/
+/* resets */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+*:not(dialog) {
+  margin: 0;
+}
+
+body {
+  line-height: 1.5;
+}
+
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+
+input, button, textarea, select {
+  font: inherit;
+}
+/* resets end */
+
+:root {
+  --very-light: hsl(50 100% 90%);
+  --light: hsl(50 100% 67%);
+  --medium: hsl(50 100% 50%);
+  --dark: hsl(50 100% 20%);
+}
+
+body {
+  font-family: "Google Sans", sans-serif;
+  color: var(--dark);
+}
+
+header {
+  padding: 16px 8px;
+  background-color: var(--light);
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}
+
+.nav-button {
+  flex: 0 1 100px;
+  background-color: transparent;
+  color: var(--dark);
+  border: none;
+  border-radius: 4px;
+  font-weight: 500;
+  cursor: pointer;
+  padding: 4px 0;
+}
+
+.nav-button:hover, .nav-button--active {
+  background-color: white;
+}
+
+h1 {
+  margin-bottom: 1em;
+  text-align: center;
+}
+
+#content {
+  padding: 16px;
+  /* max-width: 1000px;
+  margin: 0 auto; */
+}
+
+.restaurant {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.restaurant__img {
+  margin: 0 auto;
+  border: 2px solid var(--dark);
+  border-radius: 8px;
+}
+
+.restaurant__description {
+  margin-top: 1em;
+}
+
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.dish {
+  flex-basis: 350px;
+  border: 2px solid var(--dark);
+  padding: 12px;
+  background-color: var(--very-light);
+  display: flex;
+  flex-direction: column;
+  border-radius: 8px;
+}
+
+.dish__name {
+  text-align: center;
+}
+
+.dish__img {
+  max-width: 256px;
+  align-self: center;
+}
+
+.dish__description {
+  margin-bottom: 1em;
+}
+
+.dish__price {
+  font-weight: 700;
+  margin-top: auto;
+  text-align: center;
+}
+
+.contact {
+  max-width: 900px;
+  margin: 0 auto;  
+}
+
+.contact__flex {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  align-items: center;
+}
+
+.contact__form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: calc(50% - 12px);
+}
+
+.contact__name, .contact__email, .contact__message {
+  padding: 4px;
+  border-radius: 4px;
+  border: 2px solid var(--dark);
+  color: var(--dark);
+}
+
+.contact__name, .contact__email {
+  
+}
+
+.contact__message {
+  resize: none;
+}
+
+.contact__button {
+  background-color: var(--dark);
+  color: white;
+  padding: 4px;
+  border: none;
+  border-radius: 4px;
+}
+
+.contact__img {
+  width: calc(50% - 12px);
+}
+
+.contact__button {
+  cursor: pointer;
+}
+
+/*# sourceMappingURL=main.css.map*/
