@@ -44,7 +44,7 @@ nav {
   gap: 16px;
 }
 
-nav > button {
+.nav-button {
   flex: 0 1 100px;
   background-color: transparent;
   color: var(--dark);
@@ -55,7 +55,7 @@ nav > button {
   padding: 4px 0;
 }
 
-.nav-button--active {
+.nav-button:hover, .nav-button--active {
   background-color: white;
 }
 
@@ -166,7 +166,9 @@ h1 {
 }
 
 .contact__img {
-  /* flex: 0 1 400px; */
   width: calc(50% - 12px);
-  min-width: 0;
+}
+
+.contact__button {
+  cursor: pointer;
 }

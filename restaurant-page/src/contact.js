@@ -15,4 +15,11 @@ export default function showContactPage() {
     </div>
   </div> 
   `;
+
+  const contactForm = document.querySelector(".contact__form");
+  contactForm.addEventListener("submit", (e) => {
+    e.preventDefault()
+    alert("Email sent.")
+    contactForm.reset();
+  });
 }
