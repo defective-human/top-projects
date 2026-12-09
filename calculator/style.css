@@ -31,14 +31,14 @@ body {
     padding: 4px;
 }
 
-.display > .expression {
+.display__expression {
     font-size: 1.5rem;
     color: rgb(60%, 60%, 60%);
     min-height: 1.5rem;
     line-height: 1;
 }
 
-.display > .value {
+.display__number {
     font-size: 2rem;
     color: rgb(90%, 90%, 90%);
 
